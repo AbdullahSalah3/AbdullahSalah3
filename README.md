@@ -59,17 +59,14 @@ I enjoy building backend systems with Java and Spring Boot, designing scalable c
 
 ## 📊 GitHub Statistics
 
-<img width="75%" src="https://ghstats.dev/api/card?username=AbdullahSalah3&theme=midnight_sakura&hide_border=true" />
-
-<br/><br/>
-
-<img width="75%" src="https://ghstats.dev/api/langs?username=AbdullahSalah3&theme=midnight_sakura&layout=donut" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=AbdullahSalah3&show_icons=true&theme=midnight-purple&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahSalah3&layout=compact&theme=midnight-purple&hide_border=true" />
 
 <br/><br/>
 
 ### 📈 Contribution Activity
 
-<img width="90%" src="https://ghstats.dev/api/sparkline?username=AbdullahSalah3&days=30&width=800&height=180&line_color=A855F7&fill_color=8957E5" />
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdullahSalah3&theme=react-dark&hide_border=true&color=A855F7&line=A855F7&point=FFFFFF" />
 
 </div>
 
@@ -77,12 +74,12 @@ I enjoy building backend systems with Java and Spring Boot, designing scalable c
 
 <div align="center">
 
-### 🐍 Contribution Snake
+### 👻 Pac-Man Contribution Game
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/pacman-contribution-graph.svg">
 </picture>
 
 </div>
@@ -101,7 +98,8 @@ I enjoy building backend systems with Java and Spring Boot, designing scalable c
 External services used:
 - Typing SVG: readme-typing-svg
 - Skill Icons: skillicons.dev
-- GitHub Statistics: ghstats.dev
+- GitHub Statistics: github-readme-stats
+- Activity Graph: github-readme-activity-graph
 - Badges: shields.io
-- Contribution Snake: Platane/snk
+- Pac-Man Contribution Game: abozanona/pacman-contribution-graph
 -->
