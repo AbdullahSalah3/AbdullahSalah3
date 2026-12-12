@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # Hey 👋, I'm Abdullah Salah
 
@@ -77,6 +77,20 @@ I enjoy building backend systems with Java and Spring Boot, designing scalable c
 
 <div align="center">
 
+### 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
 ### 💜 Building Today. Scaling Tomorrow.
 
 *Always learning, always building.*
@@ -89,4 +103,5 @@ External services used:
 - Skill Icons: skillicons.dev
 - GitHub Statistics: ghstats.dev
 - Badges: shields.io
+- Contribution Snake: Platane/snk
 -->
