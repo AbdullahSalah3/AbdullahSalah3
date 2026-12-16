@@ -4,15 +4,17 @@
 
 ### ☁️ Cloud Engineer | ☕ Java Backend Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Exploring+Cloud+Architecture+%26+DevOps;Interested+in+Research+%26+Machine+Learning;Developing+with+Java+%26+Spring+Boot" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Developing+with+Java+%26+Spring+Boot;Exploring+AWS+%26+Cloud+Architecture;Automating+with+Docker+%26+CI%2FCD" alt="Typing SVG" />
 
-**Computer Science Undergraduate**
+**Computer Science Undergraduate | Backend & Cloud Enthusiast**
 
-Passionate about building scalable backend systems, cloud solutions, and exploring research-driven technologies in Machine Learning and AI.
+I enjoy building backend systems with Java and Spring Boot, designing scalable cloud solutions, and exploring the technologies behind modern distributed applications.
 
-🌱 Currently exploring **AWS, Docker, CI/CD & Machine Learning**
+🌱 Currently learning **AWS Solutions Architecture, Docker & CI/CD**
 
-🤝 Open to **Research, Backend, Cloud & Open-Source Collaborations**
+💡 Interested in **Cloud Engineering, Backend Architecture, DevOps, Research & Machine Learning**
+
+🤝 Open to collaborating on **Backend, Cloud, Research & Open-Source Projects**
 
 <br/>
 
@@ -25,9 +27,11 @@ Passionate about building scalable backend systems, cloud solutions, and explori
 
 <div align="center">
 
-## 🛠️ Technologies & Tools
+## 🛠️ Languages & Technologies
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,js,nodejs,react,html,css,aws,gcp,docker,githubactions,git,github,mysql,mongodb,oracle,idea,vscode,visualstudio,figma,googlecolab&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,python,js,react,html,css,aws,gcp,docker,githubactions,git,github,mysql,mongodb,oracle,idea,vscode,visualstudio,figma&theme=dark" />
+
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
 
 </div>
 
@@ -35,13 +39,15 @@ Passionate about building scalable backend systems, cloud solutions, and explori
 
 <div align="center">
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
-<img width="85%" src="./metrics.stats.svg" />
+<img width="75%" src="./metrics.stats.svg" />
 
 <br/>
 
-<img width="85%" src="./metrics.isocalendar.svg" />
+### 📈 Contribution Activity
+
+<img width="75%" src="./metrics.isocalendar.svg" />
 
 </div>
 
@@ -49,21 +55,31 @@ Passionate about building scalable backend systems, cloud solutions, and explori
 
 <div align="center">
 
-### 👻 Contribution Activity
+### 👻 Pac-Man Contribution Game
 
-<img width="65%" src="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/pacman-contribution-graph-dark.svg" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/AbdullahSalah3/AbdullahSalah3/output/pacman-contribution-graph.svg">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
 
 ### 💜 Building Today. Scaling Tomorrow.
 
-*Always learning, researching, and building.*
+*Always learning, always building.*
 
 </div>
 
 <!--
-External Services:
+External services used:
 - Typing SVG: readme-typing-svg
-- Technology Icons: skillicons.dev
-- GitHub Analytics: lowlighter/metrics
+- Skill Icons: skillicons.dev
+- GitHub Statistics & Activity: lowlighter/metrics
 - Badges: shields.io
-- Contribution Graph: abozanona/pacman-contribution-graph
+- Pac-Man Contribution Game: abozanona/pacman-contribution-graph
 -->
